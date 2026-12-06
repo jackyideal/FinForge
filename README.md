@@ -1,8 +1,8 @@
 # FinForge
 
-Code repository for “FinForge: A Self-Evolving Multi-Agent Framework for Reliable Reasoning under Conflicting Evidence.”
+**FinForge: A Self-Evolving Multi-Agent Framework for Reliable Reasoning under Conflicting Evidence**.
 
-The code for this project will be uploaded soon.
+The source code and documentation will be released soon.
 
 ## Framework
 
