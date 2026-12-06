@@ -1,6 +1,6 @@
 # FinForge
 
-**FinForge: A Self-Evolving Multi-Agent Framework for Reliable Reasoning under Conflicting Evidence**.
+Official repository for the AAAI paper **FinForge: A Self-Evolving Multi-Agent Framework for Reliable Reasoning under Conflicting Evidence**.
 
 The source code and documentation will be released soon.
 
